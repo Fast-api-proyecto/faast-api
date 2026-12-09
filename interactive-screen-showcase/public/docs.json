@@ -1,0 +1,44 @@
+{
+  "name": "GameDex",
+  "version": "1.0.0",
+  "description": "Catálogo de videojuegos conectado a la API en Render.",
+  "baseUrl": "https://faast-api.onrender.com",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/videojuegos",
+      "url": "https://faast-api.onrender.com/videojuegos",
+      "description": "Lista todos los videojuegos."
+    },
+    {
+      "method": "GET",
+      "path": "/videojuegos/{id}",
+      "url": "https://faast-api.onrender.com/videojuegos/{id}",
+      "description": "Obtiene un videojuego por ID (404 si no existe)."
+    },
+    {
+      "method": "POST",
+      "path": "/videojuegos",
+      "url": "https://faast-api.onrender.com/videojuegos",
+      "description": "Crea un nuevo videojuego."
+    },
+    {
+      "method": "PUT",
+      "path": "/videojuegos/{id}",
+      "url": "https://faast-api.onrender.com/videojuegos/{id}",
+      "description": "Actualiza un videojuego existente por ID."
+    },
+    {
+      "method": "PATCH",
+      "path": "/videojuegos/{id}",
+      "url": "https://faast-api.onrender.com/videojuegos/{id}",
+      "description": "Edita parcialmente un videojuego por ID."
+    },
+    {
+      "method": "DELETE",
+      "path": "/videojuegos/{id}",
+      "url": "https://faast-api.onrender.com/videojuegos/{id}",
+      "description": "Elimina un videojuego por ID."
+    }
+  ]
+}
